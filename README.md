@@ -10,7 +10,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://pramod2209.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/pramod-k-0178a8320">
@@ -18,7 +18,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/Pramod2209">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-6E5494?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
