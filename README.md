@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Pramod K 👋
+# Hi, I'm Pramod K
 
 ### Full-Stack Developer • AI/ML Enthusiast • Competitive Programmer
 
@@ -10,27 +10,36 @@
   <a href="mailto:kpramodkumar2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/pramod-k-0178a8320">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="YOUR_PORTFOLIO_OR_SELF_INTRO_URL">
+  <a href="https://pramod2209.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://leetcode.com/u/Pramod_K_2006/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.skillrack.com/faces/resume.xhtml?id=514497&key=e78e80b2c9eca65772d6d390f4097059673a1a0d">
+    <img src="https://img.shields.io/badge/SkillRack-Profile-00599C?style=for-the-badge" alt="SkillRack"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/kpramodkumar2006">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"/>
   </a>
 </p>
 
 </div>
 
----
+--- 
 
 ## About Me
 
 I am an Artificial Intelligence and Data Science student at **Sri Eshwar College of Engineering**, passionate about building practical solutions using **full-stack development, artificial intelligence, computer vision, data analytics, and cloud technologies**.
 
-- 🎓 B.E. Artificial Intelligence and Data Science — **2024–2028**
-- 💻 Strong interest in **Full-Stack Development, AI/ML, Computer Vision, and Data Science**
-- 🧠 Solved **1,000+ coding problems** across multiple platforms
-- 🏆 Hackathon winner and finalist in multiple national-level competitions
-- 🌱 Currently strengthening my skills in **Spring Boot, React, Machine Learning, AWS, Docker, and Data Structures**
+- B.E. Artificial Intelligence and Data Science — **2024–2028**
+- Strong interest in **Full-Stack Development, AI/ML, Cloud Technology, and Data Science**
+- Solved **1,000+ coding problems** across multiple platforms
+- Hackathon winner and finalist in multiple national-level competitions
+- Currently strengthening my skills in **Spring Boot, React, Machine Learning, AWS, Docker, and Data Structures**
 
 ---
 
@@ -70,7 +79,7 @@ Additional tools: **Power BI, Tableau, Render**
 
 ## Featured Projects
 
-### 🔧 LeakSense Twin — Diesel Air-Leak Localization
+### LeakSense Twin — Diesel Air-Leak Localization
 
 A physics, machine learning, and AI-based system for detecting and isolating air leaks in diesel engines within a test-cell environment.
 
@@ -86,7 +95,7 @@ A physics, machine learning, and AI-based system for detecting and isolating air
 
 ---
 
-### 🌐 PolyLingua — AI-Powered Multilingual Localization Engine
+### PolyLingua — AI-Powered Multilingual Localization Engine
 
 An AI-powered localization engine that enables context-aware translation across languages while preserving tone and meaning.
 
@@ -102,7 +111,7 @@ An AI-powered localization engine that enables context-aware translation across 
 
 ---
 
-### 📊 Intelligent Data Suite
+### Intelligent Data Suite
 
 An end-to-end data analytics platform that allows users to upload datasets and perform data cleaning, filtering, visualization, quality testing, and machine learning predictions.
 
@@ -118,7 +127,7 @@ An end-to-end data analytics platform that allows users to upload datasets and p
 
 ---
 
-### 🧩 PCB Board Detection System
+### PCB Board Detection System
 
 A computer vision-based inspection system designed to detect and analyze PCB boards automatically.
 
@@ -134,7 +143,7 @@ A computer vision-based inspection system designed to detect and analyze PCB boa
 
 ---
 
-### 🛒 The Better Tomorrow — MERN E-Commerce Platform
+### The Better Tomorrow — MERN E-Commerce Platform
 
 A full-stack e-commerce application that supports product browsing, secure checkout, real-time inventory tracking, and optimized API integrations.
 
@@ -171,13 +180,13 @@ A full-stack e-commerce application that supports product browsing, secure check
 | HackerRank | 3★ C • 3★ C++ • 2★ Java • 2★ Python |
 
 <p>
-  <a href="YOUR_LEETCODE_URL">
+  <a href="https://leetcode.com/u/Pramod_K_2006/">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
-  <a href="YOUR_SKILLRACK_URL">
+  <a href="https://www.skillrack.com/faces/resume.xhtml?id=514497&key=e78e80b2c9eca65772d6d390f4097059673a1a0d">
     <img src="https://img.shields.io/badge/SkillRack-Profile-00599C?style=for-the-badge" alt="SkillRack"/>
   </a>
-  <a href="YOUR_HACKERRANK_URL">
+  <a href="https://www.hackerrank.com/profile/kpramodkumar2006">
     <img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"/>
   </a>
 </p>
@@ -194,24 +203,6 @@ A full-stack e-commerce application that supports product browsing, secure check
 
 ---
 
-## Education
-
-### Sri Eshwar College of Engineering
-
-**B.E. Artificial Intelligence and Data Science**  
-2024–2028 • CGPA: **8.4** up to the third semester
-
-### Vidhya Vikashini Matriculation Higher Secondary School
-
-**Higher Secondary Certificate**  
-2023–2024 • **93%**
-
-### St. Joseph's Matriculation Higher Secondary School
-
-**Secondary School Leaving Certificate**  
-2021–2022 • **89.6%**
-
----
 
 ## GitHub Statistics
 
@@ -239,7 +230,7 @@ A full-stack e-commerce application that supports product browsing, secure check
 
 I enjoy collaborating on projects involving **AI, full-stack development, data analytics, computer vision, and cloud technologies**.
 
-📫 Reach me at **kpramodkumar2006@gmail.com**
+Reach me at **kpramodkumar2006@gmail.com**
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge" alt="Profile Views"/>
 
@@ -249,11 +240,8 @@ I enjoy collaborating on projects involving **AI, full-stack development, data a
 SETUP CHECKLIST
 
 1. Replace YOUR_GITHUB_USERNAME everywhere.
-2. Replace YOUR_LINKEDIN_URL.
-3. Replace YOUR_PORTFOLIO_OR_SELF_INTRO_URL.
-4. Add project repository or live-demo links.
-5. Replace coding-profile URLs.
-6. Rename this file to README.md.
-7. Create a public GitHub repository with the exact same name as your GitHub username.
-8. Upload this README.md file to that repository.
+2. Add project repository or live-demo links.
+3. Rename this file to README.md.
+4. Create a public GitHub repository with the exact same name as your GitHub username.
+5. Upload this README.md file to that repository.
 -->
