@@ -8,21 +8,15 @@
   <a href="mailto:kpramodkumar2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/pramod-k-0178a8320">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  &nbsp;&nbsp;
   <a href="https://pramod2209.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://leetcode.com/u/Pramod_K_2006/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/pramod-k-0178a8320">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://www.skillrack.com/faces/resume.xhtml?id=514497&key=e78e80b2c9eca65772d6d390f4097059673a1a0d">
-    <img src="https://img.shields.io/badge/SkillRack-Profile-00599C?style=for-the-badge" alt="SkillRack"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/kpramodkumar2006">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"/>
-  </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/Pramod2209">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
@@ -139,7 +133,7 @@ Additional tools: **Power BI, Tableau, Render**
 
 ## Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pramod2209&hide_border=true" alt="Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pramod2209&theme=tokyo-night&hide_border=true&area=true&custom_title=Pramod's%20Contribution%20Graph" alt="Contribution Graph"/>
 
 ---
 
